@@ -1,0 +1,7 @@
+{
+  "name": "Scale-R release",
+  "description": "On a vMAJOR.MINOR.PATCH tag: verifies package.json and CHANGELOG.md, runs checks and the secret scan, then creates a GitHub release from the changelog section.",
+  "iconName": "octicon tag",
+  "categories": ["JavaScript", "TypeScript"],
+  "filePatterns": ["package.json$", "CHANGELOG.md$"]
+}

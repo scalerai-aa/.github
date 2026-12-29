@@ -1,0 +1,71 @@
+name: Architecture decision proposal
+description: Propose an architecture decision record (ADR) for discussion before writing it.
+title: "ADR proposal: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        An ADR records one decision. Foundation decisions live in engineering-handbook `adr/`; product decisions live in the product's `docs/adr/`.
+        After agreement, write the ADR from the template in engineering-handbook `templates/adr.md` and open a pull request.
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - Foundation (engineering-handbook adr/)
+        - Product (the product's docs/adr/)
+    validations:
+      required: true
+  - type: dropdown
+    id: pillar
+    attributes:
+      label: Pillar
+      options:
+        - P01 Identity & Experience
+        - P02 Product & Architecture
+        - P03 Application Engineering
+        - P04 Data & Intelligence
+        - P05 Security & Trust
+        - P06 Infrastructure & Integration
+        - P07 Quality & Reliability
+        - P08 Knowledge & Automation
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and problem
+      description: The forces at play and the question the decision answers.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options considered
+      description: At least two real options, each with its main cost.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed decision and rationale
+    validations:
+      required: true
+  - type: textarea
+    id: consequences
+    attributes:
+      label: Consequences and risks
+      description: What changes for repositories, teams and products, and how the risks are mitigated.
+    validations:
+      required: true
+  - type: input
+    id: supersedes
+    attributes:
+      label: Supersedes or amends
+      description: ADR IDs this replaces or changes, if any.
+  - type: textarea
+    id: review
+    attributes:
+      label: Review conditions
+      description: The observable condition under which this decision should be revisited.

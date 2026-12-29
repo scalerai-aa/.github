@@ -1,0 +1,61 @@
+name: Bug report
+description: Something does not behave as documented or as its requirement says.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not report security vulnerabilities here. Follow SECURITY.md instead.
+        Never paste secrets, tokens, personal data or production data into an issue.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened
+      description: One or two sentences. State the observed behaviour, not the suspected cause.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened
+      description: Cite the requirement ID, standard or documentation that defines the expected behaviour, if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps from a clean state. Use synthetic data only.
+      placeholder: |
+        1. Run `npm run check`
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Release tag (for example v0.1.0) or commit SHA where you saw it.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Node.js version, browser or device, where relevant.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Error output, logs or screenshots with secrets and personal data removed.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: This report contains no secrets, personal data or client data.
+          required: true

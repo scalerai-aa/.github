@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "maintainers",
+    "name": "maintainers",
+    "description": "Delegates of the organisation owners. Final approval on organisation configuration.",
+    "privacy": "closed",
+    "repositories": {
+      ".github": "admin",
+      "engineering-handbook": "admin",
+      "signature-system": "admin",
+      "data-and-intelligence": "admin",
+      "security": "admin",
+      "ai-system": "admin",
+      "os-factory": "admin"
+    }
+  },
+  {
+    "slug": "architecture",
+    "name": "architecture",
+    "description": "Owns engineering-handbook and architecture decisions.",
+    "privacy": "closed",
+    "repositories": {
+      "engineering-handbook": "maintain"
+    }
+  },
+  {
+    "slug": "design-engineering",
+    "name": "design-engineering",
+    "description": "Owns signature-system and design reviews.",
+    "privacy": "closed",
+    "repositories": {
+      "signature-system": "maintain"
+    }
+  },
+  {
+    "slug": "data",
+    "name": "data",
+    "description": "Owns data-and-intelligence.",
+    "privacy": "closed",
+    "repositories": {
+      "data-and-intelligence": "maintain"
+    }
+  },
+  {
+    "slug": "security",
+    "name": "security",
+    "description": "Owns security. Required reviewer on security-sensitive paths in every repository.",
+    "privacy": "closed",
+    "repositories": {
+      ".github": "push",
+      "engineering-handbook": "push",
+      "signature-system": "push",
+      "data-and-intelligence": "push",
+      "security": "maintain",
+      "ai-system": "push",
+      "os-factory": "push"
+    }
+  },
+  {
+    "slug": "ai-engineering",
+    "name": "ai-engineering",
+    "description": "Owns ai-system.",
+    "privacy": "closed",
+    "repositories": {
+      "ai-system": "maintain"
+    }
+  },
+  {
+    "slug": "platform",
+    "name": "platform",
+    "description": "Owns .github, os-factory, CI and infrastructure standards.",
+    "privacy": "closed",
+    "repositories": {
+      ".github": "maintain",
+      "engineering-handbook": "push",
+      "os-factory": "maintain"
+    }
+  }
+]

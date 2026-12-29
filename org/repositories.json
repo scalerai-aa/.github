@@ -1,0 +1,128 @@
+[
+  {
+    "name": ".github",
+    "pillar": "P06",
+    "description": "Scale-R organisation profile, default community health files, issue and pull request templates, starter workflows and declarative organisation configuration.",
+    "visibility": "public",
+    "topics": ["scale-r", "p06", "organisation-configuration", "community-health"],
+    "settings": {
+      "has_issues": true,
+      "has_projects": false,
+      "has_wiki": false,
+      "allow_squash_merge": true,
+      "allow_merge_commit": false,
+      "allow_rebase_merge": false,
+      "delete_branch_on_merge": true,
+      "squash_merge_commit_title": "PR_TITLE",
+      "squash_merge_commit_message": "PR_BODY"
+    }
+  },
+  {
+    "name": "engineering-handbook",
+    "pillar": "P02",
+    "description": "Scale-R central index: eight-pillar map, repository catalogue, architecture decisions and engineering standards, technology radar and industry packs.",
+    "visibility": "private",
+    "topics": ["scale-r", "p02", "engineering-standards", "architecture"],
+    "settings": {
+      "has_issues": true,
+      "has_projects": false,
+      "has_wiki": false,
+      "allow_squash_merge": true,
+      "allow_merge_commit": false,
+      "allow_rebase_merge": false,
+      "delete_branch_on_merge": true,
+      "squash_merge_commit_title": "PR_TITLE",
+      "squash_merge_commit_message": "PR_BODY"
+    }
+  },
+  {
+    "name": "signature-system",
+    "pillar": "P01",
+    "description": "The Scale-R Signature System: craft principles, visual-direction method, design engineering standards, product language and the @scalerai-aa/tokens package.",
+    "visibility": "private",
+    "topics": ["scale-r", "p01", "design-system", "design-tokens"],
+    "settings": {
+      "has_issues": true,
+      "has_projects": false,
+      "has_wiki": false,
+      "allow_squash_merge": true,
+      "allow_merge_commit": false,
+      "allow_rebase_merge": false,
+      "delete_branch_on_merge": true,
+      "squash_merge_commit_title": "PR_TITLE",
+      "squash_merge_commit_message": "PR_BODY"
+    }
+  },
+  {
+    "name": "data-and-intelligence",
+    "pillar": "P04",
+    "description": "Database, data and AI engineering standards with a provider-neutral reference schema, tested migrations and row-level security patterns.",
+    "visibility": "private",
+    "topics": ["scale-r", "p04", "postgresql", "ai-engineering"],
+    "settings": {
+      "has_issues": true,
+      "has_projects": false,
+      "has_wiki": false,
+      "allow_squash_merge": true,
+      "allow_merge_commit": false,
+      "allow_rebase_merge": false,
+      "delete_branch_on_merge": true,
+      "squash_merge_commit_title": "PR_TITLE",
+      "squash_merge_commit_message": "PR_BODY"
+    }
+  },
+  {
+    "name": "security",
+    "pillar": "P05",
+    "description": "Scale-R security and trust standards, incident response, the zero-dependency secret scanner and reusable security workflows.",
+    "visibility": "private",
+    "topics": ["scale-r", "p05", "security", "secret-scanning"],
+    "settings": {
+      "has_issues": true,
+      "has_projects": false,
+      "has_wiki": false,
+      "allow_squash_merge": true,
+      "allow_merge_commit": false,
+      "allow_rebase_merge": false,
+      "delete_branch_on_merge": true,
+      "squash_merge_commit_title": "PR_TITLE",
+      "squash_merge_commit_message": "PR_BODY"
+    }
+  },
+  {
+    "name": "ai-system",
+    "pillar": "P08",
+    "description": "Universal AI constitution, portable Agent Skills, provider-neutral specialist agents and the adapters that generate tool-specific files.",
+    "visibility": "private",
+    "topics": ["scale-r", "p08", "agent-skills", "ai-agents"],
+    "settings": {
+      "has_issues": true,
+      "has_projects": false,
+      "has_wiki": false,
+      "allow_squash_merge": true,
+      "allow_merge_commit": false,
+      "allow_rebase_merge": false,
+      "delete_branch_on_merge": true,
+      "squash_merge_commit_title": "PR_TITLE",
+      "squash_merge_commit_message": "PR_BODY"
+    }
+  },
+  {
+    "name": "os-factory",
+    "pillar": "P08",
+    "description": "Scale-R project generation: product configuration schema, discovery, architecture selection, scaffolding templates and release-readiness reports.",
+    "visibility": "private",
+    "topics": ["scale-r", "p08", "scaffolding", "project-generator"],
+    "settings": {
+      "has_issues": true,
+      "has_projects": false,
+      "has_wiki": false,
+      "allow_squash_merge": true,
+      "allow_merge_commit": false,
+      "allow_rebase_merge": false,
+      "delete_branch_on_merge": true,
+      "squash_merge_commit_title": "PR_TITLE",
+      "squash_merge_commit_message": "PR_BODY"
+    }
+  }
+]

@@ -1,0 +1,69 @@
+name: Standard change
+description: Propose adding, changing or retiring a Scale-R standard.
+title: "Standard change: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Standards have one canonical location (engineering-handbook PILLARS.md). Name that location; changes elsewhere are links, not copies.
+        A change that alters what a standard means is a MAJOR version of the repository that owns it.
+  - type: input
+    id: location
+    attributes:
+      label: Canonical location
+      description: Repository and path, for example "security: standards/secrets.md".
+    validations:
+      required: true
+  - type: dropdown
+    id: pillar
+    attributes:
+      label: Pillar
+      options:
+        - P01 Identity & Experience
+        - P02 Product & Architecture
+        - P03 Application Engineering
+        - P04 Data & Intelligence
+        - P05 Security & Trust
+        - P06 Infrastructure & Integration
+        - P07 Quality & Reliability
+        - P08 Knowledge & Automation
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of change
+      options:
+        - New standard
+        - Clarification (meaning unchanged)
+        - Change of meaning (breaking)
+        - Retirement
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current rule
+      description: Quote the rule as it stands, or "None" for a new standard.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed rule
+      description: State what to do, why, and how it is checked.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Sources with URLs and the date you checked them, incidents, or measurements that justify the change.
+    validations:
+      required: true
+  - type: textarea
+    id: migration
+    attributes:
+      label: Migration
+      description: What existing repositories and products must change, and how that is verified.

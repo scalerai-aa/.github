@@ -1,0 +1,33 @@
+{
+  "login": "scalerai-aa",
+  "profile": {
+    "name": "Scale-R",
+    "description": "Scale-R AI & Automation Agency Ltd. Scale fast. Scale smart. Scale-R."
+  },
+  "member_privileges": {
+    "default_repository_permission": "none",
+    "members_can_create_repositories": false,
+    "members_can_create_public_repositories": false,
+    "members_can_create_private_repositories": false
+  },
+  "web_ui_settings": [
+    {
+      "setting": "Require two-factor authentication for everyone in the organisation",
+      "value": "enabled",
+      "reason": "The REST endpoint PATCH /orgs/{org} reports two_factor_requirement_enabled but does not accept it, so it is set in the web interface.",
+      "where": "Organisation settings, Authentication security"
+    },
+    {
+      "setting": "Public contact email, website and location on the organisation profile",
+      "value": "the owner's choice",
+      "reason": "These are the owner's decisions and are not kept in a public repository.",
+      "where": "Organisation settings, General"
+    },
+    {
+      "setting": "Visibility of each repository",
+      "value": "as in org/repositories.json",
+      "reason": "apply.mjs never changes visibility; publishing a repository is hard to reverse (ADR-0008).",
+      "where": "Repository settings, General, Danger zone"
+    }
+  ]
+}

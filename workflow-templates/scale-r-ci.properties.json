@@ -1,0 +1,7 @@
+{
+  "name": "Scale-R CI",
+  "description": "Runs npm run check, npm test and the Scale-R secret scan on pull requests and pushes to the default branch.",
+  "iconName": "octicon checklist",
+  "categories": ["JavaScript", "TypeScript"],
+  "filePatterns": ["package.json$"]
+}

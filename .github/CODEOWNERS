@@ -1,0 +1,14 @@
+# Owners of the .github repository. Later rules take precedence.
+*                         @scalerai-aa/platform
+
+# Organisation configuration and the script that applies it
+/org/                     @scalerai-aa/platform @scalerai-aa/security
+
+# Workflows: this repository's CI and the organisation starter workflows
+/.github/workflows/       @scalerai-aa/platform @scalerai-aa/security
+/workflow-templates/      @scalerai-aa/platform @scalerai-aa/security
+/.github/dependabot.yml   @scalerai-aa/platform @scalerai-aa/security
+
+# Security policy and ownership rules
+/SECURITY.md              @scalerai-aa/platform @scalerai-aa/security
+/.github/CODEOWNERS       @scalerai-aa/platform @scalerai-aa/security

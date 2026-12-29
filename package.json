@@ -1,0 +1,17 @@
+{
+  "name": "@scale-r/dot-github",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Scale-R organisation profile, community health defaults, templates and declarative organisation configuration.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "check": "node scripts/check-docs.mjs && node scripts/check-config.mjs",
+    "check:catalogue": "node scripts/check-config.mjs --catalogue ../engineering-handbook/catalogue.json",
+    "test": "node --test org/apply.test.mjs scripts/check-config.test.mjs",
+    "plan": "node org/apply.mjs"
+  }
+}

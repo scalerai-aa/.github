@@ -1,0 +1,12 @@
+# Dependabot version updates for this repository. It has no npm dependencies, so only the
+# GitHub Actions used by its workflows and starter workflows are tracked.
+# Policy: governance/dependency-policy.md.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "deps"
