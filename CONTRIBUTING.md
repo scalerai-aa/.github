@@ -2,6 +2,10 @@
 
 This is the organisation-wide default. GitHub shows it for every Scale-R repository that has no `CONTRIBUTING.md` of its own; repositories that have one add their own rules and link back here. The binding rules are in engineering-handbook `CONVENTIONS.md`. The foundation repositories named on this page (engineering-handbook, ai-system, security and the others) are private and readable by organisation members only; this page is the working summary, and where the two differ, `CONVENTIONS.md` wins.
 
+## Keep the guide current
+
+If your change alters how something works (a command, a rule, a check, a file name, a step), update `engineering-handbook: GUIDE.md`, the guide for everyone joining Scale-R, and add a line to its change history, even for a small change. Open that pull request alongside this one; the pull request template asks for it.
+
 ## Before you start
 
 - Find or open an issue using one of the issue forms. Bugs need reproduction steps; features need acceptance criteria and a pillar (P01–P08).
