@@ -33,9 +33,10 @@
 
 ## User interface
 
-<!-- For visible changes: before and after screenshots at mobile and desktop widths, and the accessibility checks done. Otherwise "Not applicable". -->
+<!-- For visible changes: before and after screenshots at mobile and desktop widths, the accessibility checks done, and the results of scripts/check-language.mjs and scripts/check-anti-generic.mjs (signature-system). Otherwise "Not applicable". -->
 
 ## Documentation
 
 - [ ] `README.md`, `ARCHITECTURE.md` or standards updated where behaviour changed.
 - [ ] `CHANGELOG.md` has an entry under `Unreleased`.
+- [ ] If this changes how something works (a command, rule, check, file name or step), `engineering-handbook: GUIDE.md` is updated with a change-history line, or this is not needed because: 
